@@ -1,3 +1,5 @@
+# Project Overview
+
 ## Objective
 We will work with mentors Salvador Hernandez and Madison Beatty, employees of Capital Insurance Group (CIG), to develop a platform-agnostic chatbot by the end of the semester. The chatbot will process CIG customer service queries regarding Billing and Accounts using natural language processing techniques and direct the user to a solution accordingly.
 
